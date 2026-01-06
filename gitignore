@@ -1,0 +1,55 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+
+
+# Environment variables
+.env
+*.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Uploads and temporary files
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Models (large files - use Git LFS if needed)
+backend/pretrained_models/*
+!backend/pretrained_models/.gitkeep
+
+# Node modules (for future frontend)
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Docker
+*.tar
+
+# uv
+uv.lock
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
