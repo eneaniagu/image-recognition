@@ -1,0 +1,37 @@
+
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: Image_classification_backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/app:/app/app
+      - ./backend/uploads:/app/uploads
+      - ./backend/pretrained_models:/app/pretrained_models
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8000
+    restart: unless-stopped
+    networks:
+      - app-network
+
+      # Placeholder for future frontend service
+      # frontend:
+      #   build:
+      #     context: ./frontend
+      #     dockerfile: Dockerfile
+      #   container_name: image-classification-frontend
+      #   ports:
+      #     - "3000:3000"
+      #   depends_on:
+      #     - backend
+      #   networks:
+      #     - app-network
+
+networks:
+  app-network:
+    driver: bridge
