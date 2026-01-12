@@ -12,7 +12,7 @@ def validate_file_size(file: UploadFile) -> bool:
     file.file.seek(0)
     return file_size <= settings.max_file_size
 
-async def validate_upload_file(file: UploadFile):
+async def validate_uploaded_file(file: UploadFile):
     if not file:
         raise HTTPException(status_code=400, detail="No file uploaded")
 

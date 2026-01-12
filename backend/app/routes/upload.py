@@ -7,10 +7,10 @@ from app.database import get_db
 from app.database import crud
 from app.utils.validation import validate_uploaded_file
 from app.utils.image_processing import load_image_for_nsfw, load_image_for_general
-from app.models.nsfw_classifier import image_identifier
+from app.models.nsfw_classifier import nsfw_classifier
+from app.models.image_identifier import image_identifier
 from app.config import settings
 
-from backend.app.models.nsfw_classifier import nsfw_classifier
 
 router  =  APIRouter(prefix="/api", tags=["upload"])
 

@@ -6,7 +6,7 @@ Base = declarative_base()
 
 
 class ClassificationResult(Base):
-    __table__ = "classification_results"
+    __tablename__ = "classification_results"
     
     id = Column(Integer,primary_key=True, index=True)
     filename = Column(String, index=True)
@@ -22,7 +22,7 @@ class ClassificationResult(Base):
 
     def to_dict(self):
         return {
-            "id": self.id
+            "id": self.id,
             "filename": self.filename,
             "nsfw_score": self.nsfw_score,
             "nsfw_class": self.nsfw_class,

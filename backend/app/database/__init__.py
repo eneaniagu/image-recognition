@@ -1,6 +1,6 @@
-from sqlalchemy.ext.asyncio import create_async_engine, Async_engine, AsyncSession, async_sessionmaker
+from sqlalchemy.ext.asyncio import ( create_async_engine,AsyncEngine,AsyncSession,async_sessionmaker )
 from app.config import settings
-from app.database.model import  Base
+from app.database.models import  Base
 
 
 

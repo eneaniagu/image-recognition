@@ -8,7 +8,7 @@ from app.config import settings
 class NSFWClassifier:
     def __init__(self):
         self.model = None
-        self.classes = [_"drawing","henti","neutral", "porn", "sexy"]
+        self.classes = ["drawing","henti","neutral", "porn", "sexy"]
         self.model_path = os.path.join(settings.model_dir, 'nsfw_model.h5')
 
 

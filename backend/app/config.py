@@ -1,5 +1,6 @@
 import os
 from dotenv import load_dotenv
+from typing import List
 
 load_dotenv()
 
@@ -12,6 +13,13 @@ class Settings:
     MAX_FILE_SIZE = 10 * 1024 * 1024
     ALLOWED_EXTENSIONS = {".jpg", ".jpeg", ".png", ".gif", ".bmp"}
 
+    # vek
+    database_url: str = "sqlite+aiosqlite:///./image_classification.db"
+    upload_dir: str = "uploads"
+    model_dir: str = "pretrained_models"
+    max_file_size: int = 10485760  # 10MB
+    allowed_extensions: List[str] = ["jpg", "jpeg", "png", "gif", "bmp", "webp"]
+    cors_origins: List[str] = ["http://localhost:3000", "http://localhost:5173"]
 
     # model settings
     MODEL_DIR = "uploads"

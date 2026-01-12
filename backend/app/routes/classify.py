@@ -1,10 +1,10 @@
 from fastapi import APIRouter, Depends, HTTPException
-from sqlalchmey.ext.asyncio import AsyncSession
+from sqlalchemy.ext.asyncio import AsyncSession
 from typing import List
 from app.database import  get_db
 from app.database import crud
 
-router = APIRouter(prefix="/api", tag=['classify'])
+router = APIRouter(prefix="/api", tags=['classify'])
 
 @router.get("/history")
 async def get_classification_history(
